@@ -1,0 +1,11 @@
+# Copy this file to android/key.properties (which is gitignored) and fill in
+# your Google Play upload keystore details before running:
+#   flutter build appbundle --release
+#
+# To generate a new upload keystore locally:
+#   keytool -genkey -v -keystore android/app/upload-keystore.jks \
+#     -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+storePassword=1234567890
+keyPassword=1234567890
+keyAlias=upload
+storeFile=upload-keystore.jks
